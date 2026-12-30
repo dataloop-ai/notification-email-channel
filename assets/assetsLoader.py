@@ -24,4 +24,4 @@ class AssetsLoader:
 
     @staticmethod
     def get_template(template):
-        return AssetsLoader.read('{0}.html'.format(template), 'r')
+        return AssetsLoader.read('{0}.html'.format(getattr(template, 'value', template)), 'r')
